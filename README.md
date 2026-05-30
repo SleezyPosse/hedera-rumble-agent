@@ -102,6 +102,20 @@ From the demo rumble `66f5d5d1` ("chess against Sherlock Holmes"):
 
 The topic shows the entire giveaway — every elimination and the payout — logged immutably as it ran.
 
+### Development & testing history (on-chain)
+
+This agent was built and tested across the campaign window. Because every rumble writes its own HCS
+topic, the testing history is itself on-chain and timestamped — HCS consensus timestamps are set by
+the network and cannot be backdated:
+
+| Date (UTC) | HCS topic | Run |
+|------------|-----------|-----|
+| 2026-05-26 | [`0.0.9062906`](https://hashscan.io/testnet/topic/0.0.9062906) | "pirate" rumble — full run to winners |
+| 2026-05-27 | [`0.0.9069015`](https://hashscan.io/testnet/topic/0.0.9069015) | "pirate rumble with gambling" — full run incl. 1 HBAR payout |
+| 2026-05-30 | [`0.0.9100110`](https://hashscan.io/testnet/topic/0.0.9100110) | "chess against Sherlock Holmes" — demo, 10 HBAR payout |
+
+(Plus several more test topics from the May 27 iteration burst, all created by operator `0.0.7045829`.)
+
 ---
 
 ## Safeguards (misuse-of-funds protections)
